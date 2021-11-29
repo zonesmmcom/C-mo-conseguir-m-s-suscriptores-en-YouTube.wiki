@@ -88,6 +88,7 @@ CONSEJO ADICIONAL: ¡Déjese llevar por los comentarios de los suscriptores de s
 Promocionar tu perfil de Instagram en otras plataformas y redes sociales puede parecer una estrategia bastante mundana, pero es importante utilizar todos los recursos a tu disposición para llamar la atención. Así que, si quieres tener más seguidores en Instagram, difunde tu actividad en la plataforma por todas partes:
 
  **En otras plataformas de medios sociales:** si aún no lo has hecho, añade un enlace a tu página de Instagram en Facebook, Twitter, LinkedIn, YouTube, etc. etc. Esto no sólo te permitirá crear fácilmente contenido para todos tus canales de redes sociales, sino que también redirigirá a tus seguidores actuales a Instagram.
+
 **En su sitio web:** probablemente ya tenga iconos de redes sociales en su sitio web. Sin embargo, también puedes ir un paso más allá y poner tu feed de Instagram en tu sitio web para inspirar a los visitantes a echar un vistazo y suscribirse. 
 
  **Por correo electrónico:** ¿por qué no añadir también un enlace a tu perfil de Instagram en tu firma de correo electrónico? Esto podría animar a sus corresponsales a tomar nota y posiblemente convertirse en seguidores. Si las campañas de MailChimp forman parte de su estrategia de marketing, también puede ser relevante promocionar su página directamente a los clientes o usuarios con dichas campañas.
