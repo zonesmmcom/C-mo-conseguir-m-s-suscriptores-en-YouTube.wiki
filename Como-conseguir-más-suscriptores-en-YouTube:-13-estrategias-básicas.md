@@ -3,11 +3,6 @@
 Youtube es el servicio de alojamiento de vídeos más popular. Por eso, atraer suscriptores a tu canal es uno de los temas más candentes. puedes utilizar [comprar suscriptores youtube](https://zonesmm.com/comprar-suscriptores-youtube/) para aumentar tu audiencia y conseguir más suscriptores.
 
 
-![https://d.radikal.ru/d13/2111/c8/16f49ba455df.jpg](https://d.radikal.ru/d13/2111/c8/16f49ba455df.jpg)
-
-
-
-
 ## 1 - publicaciones de calidad y contenido útil 
 
 Puede parecer obvio, pero te sorprendería saber cuántos vídeos son de mala calidad o carecen completamente de sentido. Si te apetece publicar un vídeo oscuro con una mala toma de la parada en un local de comida rápida de noche, hazlo en tu canal personal (y considera la posibilidad de hacerlo privado).
